@@ -9,7 +9,7 @@
   <a href="https://komildev.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/komil_khayrulloev">
+  <a href="https://kr.linkedin.com/in/komil-khayrulloyev-21b162340">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:komilxayrullayev@gmail.com">
